@@ -48,7 +48,7 @@ The objective is to analyze loan data, identify high-risk borrower segments, and
 
 ## 5. Dashboard Preview
 
-![Loan Default Risk Dashboard](dashboard.png)
+<img width="1200" height="731" alt="Screenshot 2026-12-20 185930" src="https://github.com/user-attachments/assets/c4dcaeb4-dc9f-4cce-a209-7a6bdc13d13c" />
 
 **Key Metrics**
 
